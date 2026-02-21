@@ -1,6 +1,6 @@
-# Hybrid MobileNetV2 for Complex Image Classification
+# mobilenetv2-dualconv-eca
 
-Data preprocessing, model components, and training pipeline for hybridizing MobileNetV2 with efficient convolution and lightweight attention.
+Hybrid MobileNetV2 with efficient convolution and lightweight attention for complex image classification.
 
 ## Structure
 
