@@ -39,3 +39,4 @@ python experiments/run_all.py
 
 - **CIFAR-10 / CIFAR-100**: Auto-downloaded to `./data`
 - **Tiny-ImageNet**: Set `dataset_root` in `configs/tiny_imagenet.yaml`
+# dualconv-eca-mobilenetv2
